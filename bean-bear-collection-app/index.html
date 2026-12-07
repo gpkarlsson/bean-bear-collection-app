@@ -45,8 +45,13 @@
       <h1 class="title">Grateful Dead Bean Bear Collection</h1>
       <p class="title">Track your collectible Grateful Dead bean bears</p>
     </header>
-    <!-- TODO: add toggle logic for buttons, change border color of owned bears when "show Owned Bears" button is clicked, same for "Show Bears Not Yet Owned" but different color-->
-    
+
+    <div class="mb-4 d-flex flex-wrap gap-2" id="filter-controls">
+      <button type="button" id="show-all-bears" class="btn btn-outline-primary active">Show All Bears</button>
+      <button type="button" id="show-owned-bears" class="btn btn-outline-success">Show Owned Bears</button>
+      <button type="button" id="show-not-owned-bears" class="btn btn-outline-warning">Show Bears Not Yet Owned</button>
+      <button type="button" id="reset-filters" class="btn btn-outline-secondary">Reset Filters</button>
+    </div>
 
     <div id="bear-container" class="container">
       <!-- Cards will appear here -->

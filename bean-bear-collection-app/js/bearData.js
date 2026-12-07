@@ -113,6 +113,17 @@ const gen1 = [
     venue: "Shoreline Amphitheatre",
     imagePath: "#",
   },
+  {
+    bearName: "Bertha",
+    year: "1997",
+    generation: "1",
+    inCollection: false,
+    hasHangtag: false,
+    birthday: "05/30/71",
+    tourMemory: "CHECK TO VERIFY COLLECTION STATUS",
+    venue: "Winterland",
+    imagePath: "#",
+  },
   
 ];
 
@@ -843,6 +854,17 @@ const gen8 = [
     tourMemory: "This Worcester show was my highlight of the Fall Tour. THe first set was sizzling. They opened the second set singing 'Happy Birthday' to Bill Walton, who was in attendance. The big redhead-deadhead had just started playing for the Celtics, and was flanked by Larry Bird and Kevin McHale. The place went absolutely nuts. Whenn they played the first thunderous D minor of 'Shakedown' the roof almost flew off.",
     venue: "The Centrum",
   },
+  {
+    bearName: "Peace",
+    year: "",
+    generation: "7",
+    inCollection: false,
+    hasHangtag: false,
+    birthday: "04/23/69",
+    tourMemory: "VERIFY COLLECTION STATUS",
+    venue: "The Ark",
+    imagePath: "#",
+  },
 ]
 const gen9 = [
    {
@@ -919,6 +941,17 @@ const gen9 = [
     birthday: "",
     tourMemory: "",
     venue: "",
+    imagePath: "#",
+  },
+  {
+    bearName: "Warlock",
+    year: "",
+    generation: "9",
+    inCollection: true,
+    hasHangtag: true,
+    birthday: "10/09/89",
+    tourMemory: "",
+    venue: "Hampton Coliseum",
     imagePath: "#",
   },
   
@@ -1004,7 +1037,7 @@ const gen10 = [
     bearName: "Ruby",
     year: "",
     generation: "10",
-    inCollection: true,
+    inCollection: false,
     hasHangtag: true,
     birthday: "",
     tourMemory: "",
@@ -1631,7 +1664,7 @@ const limitedEdition = [
     inCollection: true,
     hasHangtag: true,
     birthday: "10/09/82",
-    tourMemory: "I wanted to go to my first Dead sshow, but my paretns said I was too young to go alone. My Mom said I could go as long as she went with me. It was better than not going, so we went. We actually hada  really great time, she loved it and so did I. I guess you're never too young or old to get hooked on the Dead. My Mom and I went to 33 shows. It's some of the best time we've ever spent together.",
+    tourMemory: "I wanted to go to my first Dead show, but my paretns said I was too young to go alone. My Mom said I could go as long as she went with me. It was better than not going, so we went. We actually hada  really great time, she loved it and so did I. I guess you're never too young or old to get hooked on the Dead. My Mom and I went to 33 shows. It's some of the best time we've ever spent together.",
     venue: "Frost Amphitheatre",
     imagePath: "#",
   },
@@ -1760,6 +1793,17 @@ const holidayBears2001 = [
     venue: "",
     imagePath: "#",
   },
+  {
+    bearName: "Father Time",
+    year: "1999-2001",
+    generation: "Holiday 2001",
+    inCollection: false,
+    hasHangtag: false,
+    birthday: "12/31/76",
+    tourMemory: "",
+    venue: "Cow Palace",
+    imagePath: "#",
+  },
 ];
 
 const holidayBears2002 = [
@@ -1769,9 +1813,9 @@ const holidayBears2002 = [
     generation: "",
     inCollection: true,
     hasHangtag: true,
-    birthday: "",
+    birthday: "07/04/87",
     tourMemory: "",
-    venue: "",
+    venue: "Schaefer Stadium",
     imagePath: "#",
   },
   {
