@@ -666,7 +666,7 @@ const gen6 = [
     venue: "Memorial Union Ballroom",
   },
    {
-    bearName: "Love Light",
+    bearName: "Lovelight",
     year: "",
     generation: "6",
     inCollection: true,
@@ -1664,7 +1664,7 @@ const limitedEdition = [
     inCollection: true,
     hasHangtag: true,
     birthday: "10/09/82",
-    tourMemory: "I wanted to go to my first Dead show, but my paretns said I was too young to go alone. My Mom said I could go as long as she went with me. It was better than not going, so we went. We actually hada  really great time, she loved it and so did I. I guess you're never too young or old to get hooked on the Dead. My Mom and I went to 33 shows. It's some of the best time we've ever spent together.",
+    tourMemory: "I wanted to go to my first Dead show, but my parents said I was too young to go alone. My Mom said I could go as long as she went with me. It was better than not going, so we went. We actually had a really great time, she loved it and so did I. I guess you're never too young or old to get hooked on the Dead. My Mom and I went to 33 shows. It's some of the best time we've ever spent together.",
     venue: "Frost Amphitheatre",
     imagePath: "#",
   },
